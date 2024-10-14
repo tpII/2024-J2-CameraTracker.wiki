@@ -79,6 +79,20 @@ Escritura del informe de avance
 Pusheo en Github
 Montando el servidor web y comprobación del funcionamiento de la cámara
 
+**Viernes 11/10 - (3h)**
+Diseños prototipo estructura v5
+Impresión 3D agarre ESP32-Cam
+
+**Sábado 12/10 - (7h)**
+Sacado de fotos a los objetos a entrenar
+Entrenamiento modelo
+Corrección imágenes a mano
+Instalación de librerías
+
+**Lunes 14/10 - (2h)**
+- Diseño circuito esqueatico
+- Reentrega
+
 **Total de horas = 30**
 
 ### Reverte, Adriel:
