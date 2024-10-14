@@ -1,4 +1,4 @@
-### Deluca, Tadeo:
+### Deluca, Tadeo
 
 **Sábado 21/9 - (1h)**
 Planeación de tareas
@@ -28,9 +28,19 @@ Entrenamiento de imágenes
 **Lunes 7/10 - (6h)**
 Escritura del informe de avance
 
-**Total de horas = 24**
+**Sabado 12/10 - (6h)**
+Adquisición de imágenes para el entrenamiento del modelo
+Reentrenando el modelo en Edge Impulse
+Codificación de la interfaz web
 
-### La Porta, Franco:
+**Lunes 14/10 - (1h)**
+Redacción y realizando las correcciones del informe de avance 2
+
+**Total de horas = 31**
+
+***
+
+### La Porta, Franco
 
 **Miércoles 11/9 - (2h)**
 Tomado de medidas de la ESP32-Cam con un calibre
@@ -79,24 +89,22 @@ Escritura del informe de avance
 Pusheo en Github
 Montando el servidor web y comprobación del funcionamiento de la cámara
 
-**Viernes 11/10 - (3h)**
-Diseños prototipo estructura v5
-Impresión 3D agarre ESP32-Cam
+**Viernes 11/10 - (3h)** 
+Diseños prototipo estructura v5 Impresión 3D agarre ESP32-Cam
 
-**Sábado 12/10 - (7h)**
-Sacado de fotos a los objetos a entrenar
-Entrenamiento modelo en Edge-Impulse
-Corrección imágenes a mano
-Instalación de librerías de Edge-Impulse
-Pruebas del modelo y re-entrenamiento
+**Sabado 12/10 - (6h)**
+Adquisición de imágenes para el entrenamiento del modelo
+Reentrenando el modelo en Edge Impulse
+Codificación de la interfaz web
 
 **Lunes 14/10 - (1h)**
-Diseño circuito esquematico
-Correcciones Re-entrega
+Redacción y realizando las correcciones del informe de avance 2
 
-**Total de horas = 41**
+**Total de horas = 40**
 
-### Reverte, Adriel:
+***
+
+### Reverte, Adriel
 Lunes 16/9 - (1h)
 Búsqueda de materiales
 
@@ -129,5 +137,12 @@ Pruebas
 **Lunes 7/10 - (3h)**
 Escritura del informe de avance
 
-**Total de horas = 19**
+**Sabado 12/10 - (6h)**
+Adquisición de imágenes para el entrenamiento del modelo
+Reentrenando el modelo en Edge Impulse
+Codificación de la interfaz web
 
+**Lunes 14/10 - (1h)**
+Redacción y realizando las correcciones del informe de avance 2
+
+**Total de horas = 26**
