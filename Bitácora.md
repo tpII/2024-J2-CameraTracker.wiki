@@ -85,15 +85,16 @@ Impresión 3D agarre ESP32-Cam
 
 **Sábado 12/10 - (7h)**
 Sacado de fotos a los objetos a entrenar
-Entrenamiento modelo
+Entrenamiento modelo en Edge-Impulse
 Corrección imágenes a mano
-Instalación de librerías
+Instalación de librerías de Edge-Impulse
+Pruebas del modelo y re-entrenamiento
 
-**Lunes 14/10 - (2h)**
+**Lunes 14/10 - (1h)**
 Diseño circuito esquematico
 Correcciones Re-entrega
 
-**Total de horas = 42**
+**Total de horas = 41**
 
 ### Reverte, Adriel:
 Lunes 16/9 - (1h)
