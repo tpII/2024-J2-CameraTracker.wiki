@@ -1,148 +1,95 @@
-### Deluca, Tadeo
+# Bitácora de Proyecto
 
-**Sábado 21/9 - (1h)**
-Planeación de tareas
+## Deluca, Tadeo
 
-**Sábado 28/9 - (2h)**
-Llamada en Discord del grupo
-Revisión código de Discord
-Planeación de tareas
+**Total de horas: 31h.**
 
-**Marte 1/10 - (5h)**
-Investigación de entrenamiento del modelo con Edge Impulse y evaluación de alternativas.
+| Fecha           | Actividad                                                    | Horas |
+|------------------|-------------------------------------------------------------|-------|
+| **Sábado 21/9**  | Planeación de tareas.                                      | 1h    |
+| **Sábado 28/9**  | - Llamada grupal en Discord.                               | 2h    |
+|                  | - Revisión de código.                                      |       |
+|                  | - Planeación de tareas.                                    |       |
+| **Martes 1/10**  | - Investigación sobre entrenamiento de modelos con Edge Impulse. | 5h    |
+|                  | - Evaluación de alternativas.                              |       |
+| **Jueves 3/10**  | - Reunión grupal.                                         | 4h    |
+|                  | - Pruebas con la ESP32-Cam.                               |       |
+|                  | - Corrección del problema con la cámara web.              |       |
+|                  | - Pruebas de movimientos de servos en la ESP32-Cam.      |       |
+| **Sábado 5/10**  | Desarrollo del modelo de detección de objetos en Edge Impulse. | 3h    |
+| **Domingo 6/10** | Entrenamiento de imágenes.                                 | 3h    |
+| **Lunes 7/10**   | Redacción del informe de avance.                           | 6h    |
+| **Sábado 12/10** | - Adquisición de imágenes para el entrenamiento del modelo. | 6h    |
+|                  | - Reentrenamiento del modelo en Edge Impulse.             |       |
+|                  | - Codificación de la interfaz web.                         |       |
+| **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
 
-**Jueves 3/10 - (4h)**
-Reunión con el grupo
-Pruebas con la ESP32-Cam
-Intento de corrección del problema con la camara web
-Código de prueba de movimientos de servos en ESP32-Cam
-Pruebas
+---
 
+## La Porta, Franco
 
-**Sábado 5/10 - (3h)**
-Desarrollo del modelo de detección de objetos en Edge Impulse
+**Total de horas: 40h.**
 
-**Domingo 6/10 - (3h)**
-Entrenamiento de imágenes
+| Fecha           | Actividad                                                    | Horas |
+|------------------|-------------------------------------------------------------|-------|
+| **Miércoles 11/9** | - Toma de medidas de la ESP32-Cam con calibre.           | 2h    |
+|                  | - Boceto en papel de la ESP32-Cam.                        |       |
+| **Sábado 28/9**  | - Llamada grupal en Discord.                               | 2h    |
+|                  | - Revisión de código.                                      |       |
+|                  | - Planeación de tareas.                                    |       |
+| **Domingo 29/9** | - Diseño del prototipo v1.                                 | 4h    |
+|                  | - Prueba de servos con Arduino UNO.                        |       |
+|                  | - Código experimental para servos.                         |       |
+|                  | - Impresión 3D del prototipo v1.                          |       |
+| **Lunes 30/9**   | - Diseño del prototipo v2.                                 | 3h    |
+|                  | - Impresión 3D del prototipo v2.                          |       |
+| **Martes 1/10**  | - Diseño del prototipo v3.                                 | 4h    |
+|                  | - Impresión 3D del prototipo v3.                          |       |
+|                  | - Boceto del prototipo v4.                                |       |
+| **Miércoles 2/10** | Diseño e impresión 3D del prototipo v4.                 | 3h    |
+| **Jueves 3/10**  | - Prueba de la estructura con Arduino.                     | 6h    |
+|                  | - Código de movimiento de servos.                           |       |
+|                  | - Pruebas con la ESP32-Cam.                               |       |
+|                  | - Reinstalación del Arduino IDE y configuración de paquetes. |       |
+|                  | - Corrección del error de compilación.                     |       |
+|                  | - Modificaciones en la estructura.                         |       |
+| **Lunes 7/10**   | - Cambio de la ESP32-Cam.                                  | 6h    |
+|                  | - Prueba de la nueva ESP32-Cam.                            |       |
+|                  | - Redacción del informe de avance.                         |       |
+|                  | - Pusheo a GitHub.                                        |       |
+|                  | - Montaje del servidor web y verificación de la cámara.   |       |
+| **Viernes 11/10** | - Diseño del prototipo v5.                                 | 3h    |
+|                  | - Impresión 3D del soporte para la ESP32-Cam.             |       |
+| **Sábado 12/10** | - Adquisición de imágenes para el entrenamiento del modelo. | 6h    |
+|                  | - Reentrenamiento del modelo en Edge Impulse.             |       |
+|                  | - Codificación de la interfaz web.                         |       |
+| **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
 
-**Lunes 7/10 - (6h)**
-Escritura del informe de avance
+---
 
-**Sabado 12/10 - (6h)**
-Adquisición de imágenes para el entrenamiento del modelo
-Reentrenando el modelo en Edge Impulse
-Codificación de la interfaz web
+## Reverte, Adriel
 
-**Lunes 14/10 - (1h)**
-Redacción y realizando las correcciones del informe de avance 2
+**Total de horas: 26h.**
 
-**Total de horas = 31**
+| Fecha           | Actividad                                                    | Horas |
+|------------------|-------------------------------------------------------------|-------|
+| **Lunes 16/9**   | Búsqueda de materiales.                                    | 1h    |
+| **Sábado 21/9**  | Planeación de tareas.                                      | 1h    |
+| **Martes 24/9**  | - Instalación del Arduino IDE.                             | 3h    |
+|                  | - Pruebas básicas con la ESP32.                           |       |
+| **Miércoles 25/9** | - Testeo de la cámara web y del servidor web.            | 3h    |
+|                  | - Intento de corrección del problema con la cámara web.   |       |
+| **Sábado 28/9**  | - Llamada grupal en Discord.                               | 2h    |
+|                  | - Revisión de código.                                      |       |
+|                  | - Planeación de tareas.                                    |       |
+| **Miércoles 2/10** | Intento de corrección del problema con la cámara web.    | 2h    |
+| **Jueves 3/10**  | - Reunión grupal.                                         | 4h    |
+|                  | - Pruebas con la ESP32-Cam.                               |       |
+|                  | - Corrección del problema con la cámara web.              |       |
+|                  | - Pruebas de movimientos de servos en la ESP32-Cam.      |       |
+| **Lunes 7/10**   | Redacción del informe de avance.                           | 3h    |
+| **Sábado 12/10** | - Adquisición de imágenes para el entrenamiento del modelo. | 6h    |
+|                  | - Reentrenamiento del modelo en Edge Impulse.             |       |
+|                  | - Codificación de la interfaz web.                         |       |
+| **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
 
-***
-
-### La Porta, Franco
-
-**Miércoles 11/9 - (2h)**
-Tomado de medidas de la ESP32-Cam con un calibre
-Boceto ESP32-Cam en papel
-
-**Sábado 28/9 - (2h)**
-Llamada en discord del grupo
-Revisión código de discord
-Planeación de tareas
-
-**Domingo 29/9 - (4h)**
-Diseños prototipo de estructura v1
-Prueba de servos con Arduino UNO
-Código experimental para movimiento de servos 
-Impresión 3D prototipo v1
-
-**Lunes 30/9 - (3h)**
-Diseños prototipo de estructura v2
-Impresión 3D prototipo v2
-
-**Martes 1/10 - (4h)**
-Diseños prototipo estructura vv3
-Impresión 3D prototipo v3
-Boceto prototipo estructura v4
-
-**Miércoles 2/10 - (3h)**
-Boceto prototipo estructura v4
-Diseño prototipo estructura v4
-Impresión 3D prototipo v4
-
-**Jueves 3/10 - (6h)**
-Prueba de estructura con Arduino
-Código de movimiento servos
-Pruebas con la ESP32-Cam
-Re-instalación Arduino IDE
-Instalación de paquetes y librerías en el entorno Arduino
-Error de compilación (no reconoce cámara)
-Código de prueba de movimientos de servos en ESP32-Cam
-Modificación en estructura
-Pruebas
-
-**Lunes 7/10 - (6h)**
-Cambio de ESP32-Cam
-Prueba de la nueva ESP32-Cam
-Escritura del informe de avance
-Pusheo en Github
-Montando el servidor web y comprobación del funcionamiento de la cámara
-
-**Viernes 11/10 - (3h)** 
-Diseños prototipo estructura v5 Impresión 3D agarre ESP32-Cam
-
-**Sabado 12/10 - (6h)**
-Adquisición de imágenes para el entrenamiento del modelo
-Reentrenando el modelo en Edge Impulse
-Codificación de la interfaz web
-
-**Lunes 14/10 - (1h)**
-Redacción y realizando las correcciones del informe de avance 2
-
-**Total de horas = 40**
-
-***
-
-### Reverte, Adriel
-Lunes 16/9 - (1h)
-Búsqueda de materiales
-
-**Sábado 21/9 - (1h)**
-Planeación de tareas
-
-**Martes 24/9 - (3h)**
-Instalación del Arduino IDE
-Testeo básico del ESP-32 haciendo pruebas en el Serial Port
-
-**Miércoles 25/9 - (3h)**
-Testeo cámara web y servidor web
-Intento de corrección del problema con la camara web
-
-**Sábado 28/9 - (2h)**
-Llamada en Discord del grupo
-Revisión código en Discord
-Planeación de tareas
-
-**Miércoles 2/10 - (2h)**
-Intento de corrección del problema con la camara web
-
-**Jueves 3/10 - (4h)**
-Reunión con el grupo
-Pruebas con la ESP32-Cam
-Intento de corrección del problema con la camara web
-Código de prueba de movimientos de servos en ESP32-Cam
-Pruebas
-
-**Lunes 7/10 - (3h)**
-Escritura del informe de avance
-
-**Sabado 12/10 - (6h)**
-Adquisición de imágenes para el entrenamiento del modelo
-Reentrenando el modelo en Edge Impulse
-Codificación de la interfaz web
-
-**Lunes 14/10 - (1h)**
-Redacción y realizando las correcciones del informe de avance 2
-
-**Total de horas = 26**
