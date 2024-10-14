@@ -90,10 +90,10 @@ Corrección imágenes a mano
 Instalación de librerías
 
 **Lunes 14/10 - (2h)**
-- Diseño circuito esqueatico
-- Reentrega
+Diseño circuito esquematico
+Correcciones Re-entrega
 
-**Total de horas = 30**
+**Total de horas = 42**
 
 ### Reverte, Adriel:
 Lunes 16/9 - (1h)
