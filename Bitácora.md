@@ -7,22 +7,24 @@
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
 | **Sábado 21/9**  | Planeación de tareas.                                      | 1h    |
-| **Sábado 28/9**  | - Llamada grupal en Discord.                               | 2h    |
-|                  | - Revisión de código.                                      |       |
-|                  | - Planeación de tareas.                                    |       |
-| **Martes 1/10**  | - Investigación sobre entrenamiento de modelos con Edge Impulse. | 5h    |
-|                  | - Evaluación de alternativas.                              |       |
-| **Jueves 3/10**  | - Reunión grupal.                                         | 4h    |
-|                  | - Pruebas con la ESP32-Cam.                               |       |
-|                  | - Corrección del problema con la cámara web.              |       |
-|                  | - Pruebas de movimientos de servos en la ESP32-Cam.      |       |
+| **Sábado 28/9**  | Llamada grupal en Discord.                               | 2h    |
+|                  | Revisión de código.                                      |       |
+|                  | Planeación de tareas.                                    |       |
+| **Martes 1/10**  | Investigación sobre entrenamiento de modelos con Edge Impulse. | 5h    |
+|                  | Evaluación de alternativas.                              |       |
+| **Jueves 3/10**  | Reunión grupal.                                         | 4h    |
+|                  | Pruebas con la ESP32-Cam.                               |       |
+|                  | Corrección del problema con la cámara web.              |       |
+|                  | Pruebas de movimientos de servos en la ESP32-Cam.      |       |
 | **Sábado 5/10**  | Desarrollo del modelo de detección de objetos en Edge Impulse. | 3h    |
 | **Domingo 6/10** | Entrenamiento de imágenes.                                 | 3h    |
 | **Lunes 7/10**   | Redacción del informe de avance.                           | 6h    |
-| **Sábado 12/10** | - Adquisición de imágenes para el entrenamiento del modelo. | 6h    |
-|                  | - Reentrenamiento del modelo en Edge Impulse.             |       |
-|                  | - Codificación de la interfaz web.                         |       |
+| **Sábado 12/10** | Adquisición de imágenes para el entrenamiento del modelo. | 6h    |
+|                  | Reentrenamiento del modelo en Edge Impulse.             |       |
+|                  | Codificación de la interfaz web.                         |       |
 | **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
+| **Domingo 3/11** | Redacción del informe de avance Noviembre.                | 1h    |
+|                  | Codificación de la interfaz web.                        | 4h    |
 
 ---
 
