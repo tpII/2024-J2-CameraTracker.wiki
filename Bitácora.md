@@ -30,7 +30,7 @@
 
 ## La Porta, Franco
 
-**Total de horas: 40h.**
+**Total de horas: 50h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -65,10 +65,10 @@
 | **Sábado 12/10** | - Adquisición de imágenes para el entrenamiento del modelo. | 6h    |
 |                  | - Reentrenamiento del modelo en Edge Impulse.             |       |
 |                  | - Codificación de la interfaz web.                         |       |
-| **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
-|                  | Diseño circuito esquemático                               | 1h    |
+| **Lunes 14/10**  | Corrección del informe de avance 2.                       | 2h    |
+|                  | Diseño circuito esquemático                               |       |
 | **Jueves 17/10** | - Ayuda a Tadeo de instalación librerías                  | 2h    |
-| **Domingo 3/11** | - Diseño estructura versión 6                             | 6h    |
+| **Domingo 3/11** | - Diseño estructura versión 6                             | 7h    |
 |                  | - Programación movimiento servos en base a la de imagen   |       |
 |                  | - Impresión 3D estructura versión 6                       |       |
 |                  | - Prueba Step-Down                                        |       |
