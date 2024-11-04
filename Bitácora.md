@@ -104,6 +104,6 @@
 | **Jueves 31/10**  | Resolución de problemas de compilación.                       | 3h    |
 | **Viernes 1/11**  | Mergeo Edge Impulse con Web Server                       | 3h    |
 | **Sábado 2/11**  | Mergeo Edge Impulse con Web Server                       | 7h    |
-| **Domingo 2/11**  | - Reunión grupal                      | 2h    |
+| **Domingo 3/11**  | - Reunión grupal                      | 2h    |
 |   | - Elaboración de informe de avance                      | 2h    |
 
