@@ -2,7 +2,7 @@
 
 ## Deluca, Tadeo
 
-**Total de horas: 31h.**
+**Total de horas: 38h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
