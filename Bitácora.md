@@ -76,7 +76,7 @@
 
 ## Reverte, Adriel
 
-**Total de horas: 26h.**
+**Total de horas: 46h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -99,4 +99,10 @@
 |                  | - Reentrenamiento del modelo en Edge Impulse.             |       |
 |                  | - Codificación de la interfaz web.                         |       |
 | **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
+| **Miércoles 30/10**  | Resolución de problemas de compilación.                       | 3h    |
+| **Jueves 31/10**  | Resolución de problemas de compilación.                       | 3h    |
+| **Viernes 1/11**  | Mergeo Edge Impulse con Web Server                       | 3h    |
+| **Sábado 2/11**  | Mergeo Edge Impulse con Web Server                       | 7h    |
+| **Domingo 2/11**  | - Reunión grupal                      | 2h    |
+|   | - Elaboración de informe de avance                      | 2h    |
 
