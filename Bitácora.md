@@ -30,7 +30,7 @@
 
 ## La Porta, Franco
 
-**Total de horas: 50h.**
+**Total de horas: 54h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -72,6 +72,7 @@
 |                  | - Programación movimiento servos en base a la de imagen   |       |
 |                  | - Impresión 3D estructura versión 6                       |       |
 |                  | - Prueba Step-Down                                        |       |
+| **Lunes 4/11**   | Escritura informe avance (E3)                             | 4h    |
 ---
 
 ## Reverte, Adriel
