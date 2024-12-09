@@ -95,12 +95,22 @@
 |                 | Uso de 2 fuentes de tensión                                |       |
 |                 | Mediciones de voltaje de salida del stepdown               |       |
 |                 | Probando nuevo código de movimiento de servos              |       |
-| **Viernes 6/12** | Pruebas en la Facultad                                    | 5h    |
-|                  | Pruebas en la Facultad                                    |       |
-|                  | Pruebas en la Facultad                                    |       |
-|                  | Pruebas en la Facultad                                    |       |
-
-
+| **Viernes 6/12** | Pruebas en la Facultad                                    | 6h    |
+|                  | Obtención de nueva fuente de tensión                      |       |
+|                  | Cabio de servos                                           |       |
+|                  | Medición tensión salida                                   |       |
+|                  | Pruebas de consumo máximo de corriente                    |       |
+| **Sábado 7/12** | Pruebas definitivas                                        | 6h    |
+|                 | Calibración de ángulos                                     |       |
+|                 | Mejoras en el código                                       |       |
+|                 | Videos de Proyecto funcional                               |       |
+| **Domingo 8/12** | Diseño base final                                      | 4h    |
+|                  | Impresiones 3D                                         |       |
+|                  | Obtención Placa agujereada                             |       |
+|                  | Soldadura de pines sobre placa                         |       |
+|                  | Organización de los cables                             |       |
+| **Lunes 9/12**   | Actualización de repositorio en GitHub                 | 4h    |
+|                  | Escritura informe final                                |       |    
 ---
 
 ## Reverte, Adriel
