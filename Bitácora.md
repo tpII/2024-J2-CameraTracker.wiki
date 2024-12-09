@@ -77,7 +77,7 @@
 
 ## Reverte, Adriel
 
-**Total de horas: 80h.**
+**Total de horas: 82h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -108,13 +108,15 @@
 | **Domingo 3/11**  | - Reunión grupal                      | 4h    |
 |   | - Elaboración de informe de avance                      |     |
 | **Lunes 4/11**   | Escritura informe avance (E3)                             | 4h    |
-| **Miercoles 20/11**   | Desarrollo proyecto                              | 3h    |
+| **Miercoles 20/11**   | Desarrollo proyecto, intento de solución problemas físicos | 3h    |
 | **Miercoles 27/11**   | Desarrollo proyecto                              | 4h    |
+| **Lunes 2/12**   | Solución problemas de drivers                             | 2h    |
+|    | Debugging físico                            |     |
 | **Jueves 5/12**   | Desarrollo código                              | 5h    |
-|    | Debugging fisico problemas con los servos y fuente                            |     |
-| **Viernes 6/12**   | Desarrollo codigo del proyecto                            | 6h    |
-|    | Debugging fisico problemas con la fuente                             |     |
-| **Sabado 7/12**   | Desarrollo codigo del proyecto                            | 5h    |
-|    | Debugging fisico problemas con los servos                            |     |
-|    | Testeos y creacion del video                            |     |
+|    | Debugging físico problemas con los servos y fuente                            |     |
+| **Viernes 6/12**   | Desarrollo código del proyecto                            | 6h    |
+|    | Debugging físico problemas con la fuente                             |     |
+| **Sabado 7/12**   | Desarrollo código del proyecto                            | 5h    |
+|    | Debugging físico problemas con los servos                            |     |
+|    | Testeos del proyecto y creación del video                            |     |
 | **Domingo 8/12**   | Escritura informe final                            | 4h    |
