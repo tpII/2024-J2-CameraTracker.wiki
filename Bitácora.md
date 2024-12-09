@@ -73,6 +73,34 @@
 |                  | - Impresión 3D estructura versión 6                       |       |
 |                  | - Prueba Step-Down                                        |       |
 | **Lunes 4/11**   | Escritura informe avance (E3)                             | 4h    |
+| **Viernes 8/11** | Prueba esp32cam con servo                                 | 3h    |
+|                  | Ajustes de ángulos                                        |       |
+| **Miércoles 13/11** |  Prueba esp32cam con servos                            | 3h    |
+| **Lunes 18/11** | Problemas con buffers y semáforos                          | 4h    |
+| **Sábado 30/11**  | Pruebas y corrección de errores en el código             | 3h    |
+| **Lunes 2/12** | Pruebas                                                     | 3h    |
+|                | Diseño prototipo de base                                    | 3h    |
+| **Martes 3/12** | Impresión 3d base prototipo                                | 6h    |
+|                 | Modificaciones en la base                                  |       |
+|                 | Pruebas en la Facultad                                     |       |
+|                 | Arreglamos fallo reinstalando paquetes y librerías         |       |
+|                 | Modificaciones leves del código                            |       |
+|                 | Error de cámara                                            |       |
+|                 | Búsqueda de una nueva ESP32-Cam                            |       |   
+| **Miércoles 4/12** | Diseño nueva estructura                                 | 1h    |
+| **Jueves 5/12** | Impresión 3d                                               | 5h    |
+|                 | Obtención de nueva ESP32-Cam                               |       |
+|                 | Pruebas en la Facultad                                     |       |
+|                 | Cambio de servos                                           |       |
+|                 | Uso de 2 fuentes de tensión                                |       |
+|                 | Mediciones de voltaje de salida del stepdown               |       |
+|                 | Probando nuevo código de movimiento de servos              |       |
+| **Viernes 6/12** | Pruebas en la Facultad                                    | 5h    |
+|                  | Pruebas en la Facultad                                    |       |
+|                  | Pruebas en la Facultad                                    |       |
+|                  | Pruebas en la Facultad                                    |       |
+
+
 ---
 
 ## Reverte, Adriel
