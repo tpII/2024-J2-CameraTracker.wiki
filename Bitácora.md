@@ -77,7 +77,7 @@
 
 ## Reverte, Adriel
 
-**Total de horas: 49h.**
+**Total de horas: 80h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -107,4 +107,14 @@
 | **Sábado 2/11**  | Mergeo Edge Impulse con Web Server                       | 7h    |
 | **Domingo 3/11**  | - Reunión grupal                      | 2h    |
 |   | - Elaboración de informe de avance                      | 2h    |
-
+| **Lunes 4/11**   | Escritura informe avance (E3)                             | 4h    |
+| **Miercoles 20/11**   | Desarrollo proyecto                              | 3h    |
+| **Miercoles 27/11**   | Desarrollo proyecto                              | 4h    |
+| **Jueves 5/12**   | Desarrollo código                              | 2h    |
+|    | Debugging fisico problemas con los servos y fuente                            | 3h    |
+| **Viernes 6/12**   | Desarrollo codigo del proyecto                            | 1h    |
+|    | Debugging fisico problemas con la fuente                             | 5h    |
+| **Sabado 7/12**   | Desarrollo codigo del proyecto                            | 2h    |
+|    | Debugging fisico problemas con los servos                            | 2h    |
+|    | Testeos y creacion del video                            | 1h    |
+| **Domingo 8/12**   | Escritura informe final                            | 4h    |
