@@ -105,16 +105,16 @@
 | **Jueves 31/10**  | Resolución de problemas de compilación.                       | 3h    |
 | **Viernes 1/11**  | Mergeo Edge Impulse con Web Server                       | 3h    |
 | **Sábado 2/11**  | Mergeo Edge Impulse con Web Server                       | 7h    |
-| **Domingo 3/11**  | - Reunión grupal                      | 2h    |
-|   | - Elaboración de informe de avance                      | 2h    |
+| **Domingo 3/11**  | - Reunión grupal                      | 4h    |
+|   | - Elaboración de informe de avance                      |     |
 | **Lunes 4/11**   | Escritura informe avance (E3)                             | 4h    |
 | **Miercoles 20/11**   | Desarrollo proyecto                              | 3h    |
 | **Miercoles 27/11**   | Desarrollo proyecto                              | 4h    |
-| **Jueves 5/12**   | Desarrollo código                              | 2h    |
-|    | Debugging fisico problemas con los servos y fuente                            | 3h    |
-| **Viernes 6/12**   | Desarrollo codigo del proyecto                            | 1h    |
-|    | Debugging fisico problemas con la fuente                             | 5h    |
-| **Sabado 7/12**   | Desarrollo codigo del proyecto                            | 2h    |
-|    | Debugging fisico problemas con los servos                            | 2h    |
-|    | Testeos y creacion del video                            | 1h    |
+| **Jueves 5/12**   | Desarrollo código                              | 5h    |
+|    | Debugging fisico problemas con los servos y fuente                            |     |
+| **Viernes 6/12**   | Desarrollo codigo del proyecto                            | 6h    |
+|    | Debugging fisico problemas con la fuente                             |     |
+| **Sabado 7/12**   | Desarrollo codigo del proyecto                            | 5h    |
+|    | Debugging fisico problemas con los servos                            |     |
+|    | Testeos y creacion del video                            |     |
 | **Domingo 8/12**   | Escritura informe final                            | 4h    |
