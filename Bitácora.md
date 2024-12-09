@@ -30,7 +30,7 @@
 
 ## La Porta, Franco
 
-**Total de horas: 54h.**
+**Total de horas: 105h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
