@@ -2,7 +2,7 @@
 
 ## Deluca, Tadeo
 
-**Total de horas: 92h.**
+**Total de horas: 95h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -36,6 +36,7 @@
 |    | Debugging físico problemas con los servos                            |     |
 |    | Testeos del proyecto y creación del video                            |     |
 | **Domingo 8/12**   | Escritura informe final                            | 4h    |
+| **Lunes 9/12**   | Escritura informe final                    | 3h    |
 
 ---
 
