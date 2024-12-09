@@ -2,7 +2,7 @@
 
 ## Deluca, Tadeo
 
-**Total de horas: 44h.**
+**Total de horas: 92h.**
 
 | Fecha           | Actividad                                                    | Horas |
 |------------------|-------------------------------------------------------------|-------|
@@ -25,6 +25,17 @@
 | **Lunes 14/10**  | Corrección del informe de avance 2.                       | 1h    |
 | **Domingo 3/11** | Redacción del informe de avance Noviembre.                | 1h    |
 |                  | Codificación de la interfaz web.                        | 4h    |
+|  **Viernes 22/11**   | Desarrollo de la bounding box                         | 8h    |
+|  **Sábado 23/11**   | Desarrollo de la bounding box                              | 12h    |
+|  **Domingo 24/11**   | Desarrollo código                              | 8h    |
+|  **Jueves 5/12**   | Desarrollo código                              | 5h    |
+|    | Debugging físico problemas con los servos y fuente                            |     |
+| **Viernes 6/12**   | Desarrollo código del proyecto                            | 6h    |
+|    | Debugging físico problemas con la fuente                             |     |
+| **Sabado 7/12**   | Desarrollo de los botones de selección                            | 5h    |
+|    | Debugging físico problemas con los servos                            |     |
+|    | Testeos del proyecto y creación del video                            |     |
+| **Domingo 8/12**   | Escritura informe final                            | 4h    |
 
 ---
 
